@@ -1,11 +1,10 @@
-### Olá, eu sou o [GABRIEL BORGES]! 👋
+### Olá, eu sou o GABRIEL BORGES! 👋
 
 Sou Estudante de Direito e Sistemas de Informação | apaixonado por tecnologia e resolução de problemas. Atualmente trabalho com [JS, PYTHOM, PHP, SQL ] e estou estudando [formas de implementar meu conhecimento jurico no ambito tecnologico].
 
 - 🔭 Atualmente estou trabalhando na **[PAULO ROCHA BARRA E ADVOGADOS ASSOCIADOS ]**
-- 🌱 Estou aprendendo **[Tecnologia X e Y]**
-- 👯 Procuro colaborar em projetos de **[Open Source / Educação / etc]**
-- 💬 Pergunte-me sobre **[Assuntos que você domina]**
+- 🌱 Estou aprendendo **[Tecnologia java e php ]**
+- 👯 Procuro colaborar em projetos de **[juridco/ Educação / etc]**
 - 📫 Como me encontrar: **[Gabriel.mota@paulobarraadvogados.com.br]**
 
 ---
@@ -34,9 +33,9 @@ Sou Estudante de Direito e Sistemas de Informação | apaixonado por tecnologia 
 
 ### ⚡ Atividades Recentes
 
-* 🐛 Corrigi um bug no repo **[Nome do Repo]**
-* 🚀 Lancei a versão 1.0 do **[Seu Projeto]**
-* 📚 Li um artigo interessante sobre **[Tema]**
+* 🐛 criamos um banco de dados de processos.
+* 🚀 desenvolvemos um aplicativo de agendamento de sala de reunião.
+* 📚  criamos automações e soluções juridicas.
 
 ---
 
